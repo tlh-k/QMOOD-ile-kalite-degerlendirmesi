@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environment
+venv/
+env/
+.env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Downloaded source code (büyük dosyalar)
+tools/commons-lang-src/
+tools/ck-tool/
+
+# Temp
+*.tmp
+*.log
+Teknik_Rapor/
+Sunum_Dosyasi/
